@@ -1,0 +1,24 @@
+h1{
+    color: red;
+}
+
+h2{
+    color:#FFA500;
+}
+
+h3{
+    color: rgb(255, 255, 0);
+}
+
+h4{
+    color: rgba(0, 255, 0, 1);
+}
+
+h5{
+    color: hsl(240, 100%, 50%);
+}
+
+h6{
+    color: hsla(275, 51%, 50%, 0.5);
+}
+
